@@ -5,6 +5,7 @@ import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { HiMail } from "react-icons/hi";
 import { MdLocationOn } from "react-icons/md";
 
+
 const contactMethods = [
   {
     icon: <HiMail className="text-2xl" />,
@@ -89,7 +90,7 @@ export default function ContactPage() {
         animate={{ opacity: 1 }}
         transition={{ delay: 0.7, duration: 0.4 }}
       >
-        <p className="text-sm text-gray-400 dark:text-white/30 flex items-center justify-center gap-1">
+        <p className="text-sm text-gray-400 dark:text-white/50 flex items-center justify-center gap-1">
           <MdLocationOn className="text-base" />
           Based in Norway · Open to remote opportunities
         </p>
