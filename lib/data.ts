@@ -1,13 +1,15 @@
 import eCommerceWebsite from "@/public/eCommerce.jpg";
 import hotelWebsite from "@/public/holidaze.jpg";
 import AiSkillVita from "@/public/AiSillVita.png";
+import dashboardWebpage from "@/public/dashboardWebpage.png";
+import gamehub from "@/public/gamehub.png";
 
 export const normi = [
   {
     name: "Normi",
     company: "Normi",
     location: "Trondheim, Norway",
-    website:"https://normi.no/",
+    website: "https://normi.no/",
     jobTitle: "Full-Stack Developer (Frontend Specialisation)",
     duration: "May 2024 – Present",
     description:
@@ -62,9 +64,9 @@ export const projectsData = [
   {
     title: "AISkillVita",
     about:
-      "An AI-powered tool that helps job seekers create tailored CVs and cover letters by analysing job postings and matching them against their existing skills.",
+      "One place, one upload — AI analyses the job, matches your skills, and generates a tailored CV and cover letter. Efficient, focused, and no back and forth.",
     description:
-      "AISkillVita is a personal project I built to explore real-world AI integration. Users upload their PDF CV once and the app parses and structures their professional information, then analyses any job posting to produce a fit score, highlight skill matches, and flag gaps. From there, it generates a customised CV and cover letter for that specific role, with in-browser editing and one-click PDF download. Building this gave me hands-on experience with PDF processing, streaming AI responses, and designing a smooth end-to-end user flow around generative AI.",
+      "AISkillVita was driven by one question: how does AI actually work under the hood? I wanted to build something real enough to find out. The idea was to make job applications more intentional — upload your CV once, paste a job description, and let the app handle the analysis. It parses your PDF, extracts your experience and skills, scores the match against the role, surfaces gaps, and generates a customised CV and cover letter you can edit in-browser and download as a PDF. Everything stays in one place. What I really gained from building this was everything underneath that flow: how to engineer prompts that produce consistent, structured output, how streaming responses work, how to process PDFs server-side, and how to design an experience around AI that feels reliable rather than unpredictable. It was the first project where I owned every layer end-to-end, and it gave me a solid foundation for integrating AI into real products.",
     tags: [
       "Next.js",
       "TypeScript",
@@ -78,46 +80,48 @@ export const projectsData = [
     liveUrl: "https://aiskillvita.vercel.app/",
   },
   {
-    title: "Project Four",
-    about: "Placeholder — replace with your project description once ready.",
+    title: "Holidaze",
+    about:
+      "My final exam project at Noroff — a full accommodation booking platform where travellers can discover and book venues, and hosts can list and manage their properties.",
     description:
-      "Full description coming soon. This project will showcase another piece of your work.",
-    tags: ["React", "TypeScript", "Tailwind CSS"],
-    imageUrl: eCommerceWebsite,
-    gitHubUrl: "https://github.com/sayeda-chattopadhyay",
-    liveUrl: "#",
-  },
-  {
-    title: "Project Five",
-    about: "Placeholder — replace with your project description once ready.",
-    description:
-      "Full description coming soon. This project will showcase another piece of your work.",
-    tags: ["Next.js", "TypeScript", "Tailwind CSS"],
+      "Holidaze was the project that made everything click. It was my graduation exam at Noroff, and I wanted to build something that felt real — not just a college project. The platform works on two levels: travellers can browse and book venues with a calendar date picker, and registered venue managers get a full admin panel to create, update, and manage their listings and bookings. I designed the full UX in Figma first — wireframes, a style guide, mid-fidelity prototypes — before writing a single line of code. That design-first approach shaped how I build to this day. On the dev side, I used React with Tailwind CSS for styling, and React Date Picker for the calendar. Managing the two distinct user roles and keeping the experience clean for both was the biggest challenge, and one I'm genuinely proud of solving.",
+    tags: ["JavaScript", "React", "Tailwind CSS", "React Date Picker", "Figma"],
     imageUrl: hotelWebsite,
-    gitHubUrl: "https://github.com/sayeda-chattopadhyay",
-    liveUrl: "#",
+    gitHubUrl: "https://github.com/sayeda-chattopadhyay/holidaze",
+    liveUrl: "https://enjoy-holidaze.netlify.app/",
   },
   {
     title: "la-boutique",
     about:
-      "This e-commerce website delivers a user-friendly experience, allowing seamless product exploration, search, and purchase.",
+      "My first React project — a fully functional eCommerce store where I learned to think in components, manage state, and build something a real user could actually shop from.",
     description:
-      "As part of a Noroff assignment, I created la-Boutique, an intuitive, functional, and responsive eCommerce website using React. Users can effortlessly add items to their cart and enjoy flexibility with options to add or remove selected products. The site is styled with Bootstrap and styled components, ensuring a seamless user experience. To enhance data validation, I incorporated a validated contact form utilizing Yup and react-hook-form. This project marked my initiation into React application development, and its implementation presented a valuable learning experience.",
-    tags: ["JavaScript", "React", "Bootstrap", "styled-components", "Yup"],
+      "la-boutique was the project where React stopped feeling foreign and started feeling like home. It was a Noroff assignment, but I treated it like a real store. I built out product browsing, search, a shopping cart with add and remove functionality, and a checkout flow. Styling was done with Bootstrap and styled-components, and I used Yup with react-hook-form to make the contact form properly validated — not just cosmetically. Looking back, this project was more about learning how to think in React than about any specific feature. Every bug I hit, every re-render I had to debug, every component I had to redesign — it all built the foundation I still rely on.",
+    tags: ["JavaScript", "React", "Bootstrap", "Styled Components", "Yup", "React Hook Form"],
     imageUrl: eCommerceWebsite,
     gitHubUrl: "https://github.com/sayeda-chattopadhyay/la-boutique",
     liveUrl: "https://la-boutique.netlify.app",
   },
   {
-    title: "Holidaze",
+    title: "Crypto Dashboard",
     about:
-      "This dual-purpose vacation website allows users to lease their own venues as well as reserve accommodations for their holidays.",
+      "A customisable cryptocurrency dashboard I built to learn data visualisation — real-time market data, interactive charts, and drag-and-drop widgets you can rearrange and save.",
     description:
-      "Holidaze, my final project for Noroff's front-end development course, introduces a new front-end application for an accommodation booking site. It features a user-friendly interface for booking holidays and an admin panel for venue registration and booking management. The project embraces modern front-end workflows, utilizing Gantt charts, Kanban boards, and mid-fidelity prototypes in Figma. Crafted with React.js and styled with Tailwind CSS, the website boasts a seamless user experience. Formik handles state management and form validation, while the integration of React Date Picker adds a sophisticated calendar feature. This comprehensive endeavor reflects not just technical proficiency but also a genuine enjoyment of the creative process, marking a milestone in my front-end development journey.",
-    tags: ["javascript", "React", "Taiwind", "Formik"],
-    imageUrl: hotelWebsite,
-    gitHubUrl: "https://github.com/sayeda-chattopadhyay/holidaze",
-    liveUrl: "https://enjoy-holidaze.netlify.app/",
+      "This project came out of curiosity about data visualisation and state management. I wanted to go beyond simple list-based UIs and build something that actually moved — charts that updated, widgets that could be dragged around and saved across sessions. I used the CoinGecko API with React Query for efficient data fetching and caching, Recharts for bar, line, and pie charts, and DnD Kit for the drag-and-drop layout. Widget configurations persist in localStorage, so the dashboard remembers your setup on reload. It was also my first serious project with TypeScript, and the discipline it forced me into — thinking through data shapes before writing components — quietly changed how I approach every project since.",
+    tags: ["React", "TypeScript", "Recharts", "React Query", "DnD Kit", "CoinGecko API"],
+    imageUrl: dashboardWebpage,
+    gitHubUrl: "https://github.com/sayeda-chattopadhyay/dashboard",
+    liveUrl: "https://chart-dashx.netlify.app/",
+  },
+  {
+    title: "Game Hub",
+    about:
+      "A game discovery app I built for fun — browse thousands of games, filter by genre or platform, and find your next obsession.",
+    description:
+      "Game Hub was a purely fun project, but it taught me a lot. I built it to get comfortable with TypeScript in a low-stakes environment — somewhere I could experiment without the pressure of a school deadline or a client. The app pulls from the RAWG API and lets you browse a large catalogue of games, filter by genre, platform, or rating, and search for something specific. The UI is clean and fast, built with Vite for a snappy development experience. What I took away from this project wasn't just the TypeScript practice — it was learning how to structure an app around external API data: how to handle loading states gracefully, keep the UI responsive, and avoid the kind of data-fetching spaghetti that makes projects hard to maintain.",
+    tags: ["TypeScript", "React", "Vite", "RAWG API", "CSS Modules"],
+    imageUrl: gamehub,
+    gitHubUrl: "https://github.com/sayeda-chattopadhyay/video-game-hub",
+    liveUrl: "https://video-game-hub.vercel.app/",
   },
 ] as const;
 
