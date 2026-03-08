@@ -12,11 +12,7 @@ const Header = () => {
 
   return (
     <header className="z-999 relative">
-      <motion.div
-        className="fixed top-0 left-1/2 h-18 w-full rounded-none border border-white/40 bg-white/80 shadow-lg shadow-black/3 backdrop-blur sm:top-6 sm:h-13 sm:w-xl sm:rounded-full"
-        initial={{ y: -100, x: "-50%", opacity: 0 }}
-        animate={{ y: 0, x: "-50%", opacity: 1 }}
-      ></motion.div>
+      <div className="fixed top-0 left-1/2 -translate-x-1/2 h-18 w-full rounded-none border border-white/40 bg-white/80 shadow-lg shadow-black/3 backdrop-blur sm:top-6 sm:h-13 sm:w-xl sm:rounded-full" />
 
       {/* Social icons — fixed top right */}
       <div className="fixed top-[0.9rem] right-10 sm:top-[1.85rem] flex items-center gap-3 z-999">
@@ -52,11 +48,9 @@ const Header = () => {
           {links.map((link) => {
             const isActive = pathname === link.path;
             return (
-              <motion.li
+              <li
                 className="h-3/4 flex items-center justify-center relative"
                 key={link.path}
-                initial={{ y: -100, opacity: 0 }}
-                animate={{ y: 0, opacity: 1 }}
               >
                 <Link
                   className={clsx(
@@ -78,7 +72,7 @@ const Header = () => {
                     ></motion.span>
                   )}
                 </Link>
-              </motion.li>
+              </li>
             );
           })}
         </ul>

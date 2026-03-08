@@ -46,9 +46,7 @@ const Introduction = () => {
                 boxShadow: "0px 0px 8px rgb(255,255,255)",
               }}
             >
-              <motion.a href="#projects" className="uppercase">
-                See my works
-              </motion.a>
+              <motion.a href="/projects">See my works</motion.a>
             </motion.div>
             <motion.div
               className="px-4 py-2 sm:px-5 sm:py-3 mt-8  bg-[#803363] text-white rounded-lg dark:border-[#803363] dark:bg-white/80 dark:text-gray-900"
@@ -58,9 +56,7 @@ const Introduction = () => {
                 boxShadow: "0px 0px 8px rgb(255,255,255)",
               }}
             >
-              <motion.a href="/about" className="uppercase">
-                About me
-              </motion.a>
+              <motion.a href="/about">About me</motion.a>
             </motion.div>
           </div>
         </div>

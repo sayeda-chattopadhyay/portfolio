@@ -40,7 +40,7 @@ const iconMap: Record<string, React.ReactNode> = {
 
 const About = () => {
   return (
-    <section className="mb-20 max-w-208 mx-auto sm:mt-20 sm:mb-40 scroll-mt-28 px-4 py-2">
+    <section className="mb-20 max-w-208 mx-auto sm:mt-20 sm:mb-40 px-4 py-2">
       {/* <SectionHeading>About me</SectionHeading> */}
 
       {/* Hero */}
