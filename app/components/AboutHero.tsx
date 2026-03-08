@@ -1,16 +1,16 @@
 "use client";
 
 import Image from "next/image";
-import { motion } from "motion/react";
+//import { motion } from "motion/react";
 import sayedaPicture from "@/public/sayedaPicture.jpeg";
 
 const AboutHero = () => {
   return (
-    <motion.div
+    <div
       className="flex flex-col sm:flex-row items-center sm:items-stretch gap-8 mb-16"
-      initial={{ opacity: 0, y: 40 }}
-      animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.5 }}
+      // initial={{ opacity: 0, y: 40 }}
+      // animate={{ opacity: 1, y: 0 }}
+      // transition={{ duration: 0.5 }}
     >
       {/* Image */}
       <div className="shrink-0 w-48 sm:w-64">
@@ -44,7 +44,7 @@ const AboutHero = () => {
           through in everything I do.
         </p>
       </div>
-    </motion.div>
+    </div>
   );
 };
 
