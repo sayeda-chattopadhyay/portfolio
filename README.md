@@ -11,10 +11,10 @@ Personal portfolio website built with Next.js 15, showcasing my work as a Full-S
 ## Table of Contents
 
 - [About](#about)
+- [Functionalities](#functionalities)
 - [Pages](#pages)
 - [Tech Stack](#tech-stack)
 - [Project Structure](#project-structure)
-- [Getting Started](#getting-started)
 - [Features](#features)
 - [Contact](#contact)
 
@@ -22,18 +22,27 @@ Personal portfolio website built with Next.js 15, showcasing my work as a Full-S
 
 ## About
 
-This is my personal portfolio — a space to share who I am, what I've built, and how I work. It covers my professional experience at Normi, personal and school projects, skills, and a way to get in touch.
+This is my personal portfolio — a space to share who I am, what I've built, and how I work. It covers my professional and personal experience, projects, skills, and a way to get in touch.
+
+---
+
+## Functionalities
+
+- Five projects displayed as cards with GitHub and live site links
+- Featured project highlighted at the top, remaining projects in a grid
+- View and download CV
+- Contact via email, LinkedIn, or GitHub
 
 ---
 
 ## Pages
 
-| Route       | Description                                                                |
-| ----------- | -------------------------------------------------------------------------- |
-| `/`         | Home — introduction, skills, current work at Normi, and a link to projects |
-| `/about`    | Background, journey, process, and CV download                              |
-| `/projects` | Featured project (AISkillVita) + grid of all projects                      |
-| `/contact`  | Contact methods — email, LinkedIn, GitHub                                  |
+| Route       | Description                                                       |
+| ----------- | ----------------------------------------------------------------- |
+| `/`         | Home — introduction, skills, current work, and a link to projects |
+| `/about`    | Background, journey, process, and CV download                     |
+| `/projects` | Featured project (AISkillVita) + grid of all projects             |
+| `/contact`  | Contact methods — email, LinkedIn, GitHub                         |
 
 ---
 
@@ -69,20 +78,6 @@ This is my personal portfolio — a space to share who I am, what I've built, an
 ```
 
 > All content lives in `lib/data.ts` — to update projects, skills, or experience, edit that file.
-
----
-
-## Getting Started
-
-```bash
-# Install dependencies
-npm install
-
-# Run development server
-npm run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ---
 
