@@ -135,7 +135,7 @@ export const projectsData = [
     tags: ["TypeScript", "React", "Vite", "RAWG API", "CSS Modules"],
     imageUrl: gamehub,
     gitHubUrl: "https://github.com/sayeda-chattopadhyay/video-game-hub",
-    liveUrl: "https://video-game-hub.vercel.app/",
+    liveUrl: "https://video-game-hub-wu6g.vercel.app/",
   },
 ] as const;
 
