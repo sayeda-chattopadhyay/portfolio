@@ -82,7 +82,7 @@ export const projectsData = [
   {
     title: "Holidaze",
     about:
-      "My final exam project at Noroff — a full accommodation booking platform where travellers can discover and book venues, and hosts can list and manage their properties.",
+      "My final exam project at Noroff where I built a full accommodation booking platform where travellers can discover and book venues, and hosts can list and manage their properties.",
     description:
       "Holidaze was the project that made everything click. It was my graduation exam at Noroff, and I wanted to build something that felt real — not just a college project. The platform works on two levels: travellers can browse and book venues with a calendar date picker, and registered venue managers get a full admin panel to create, update, and manage their listings and bookings. I designed the full UX in Figma first — wireframes, a style guide, mid-fidelity prototypes — before writing a single line of code. That design-first approach shaped how I build to this day. On the dev side, I used React with Tailwind CSS for styling, and React Date Picker for the calendar. Managing the two distinct user roles and keeping the experience clean for both was the biggest challenge, and one I'm genuinely proud of solving.",
     tags: ["JavaScript", "React", "Tailwind CSS", "React Date Picker", "Figma"],
@@ -104,7 +104,7 @@ export const projectsData = [
   {
     title: "Crypto Dashboard",
     about:
-      "A customisable cryptocurrency dashboard I built to learn data visualisation — real-time market data, interactive charts, and drag-and-drop widgets you can rearrange and save.",
+      "A customisable cryptocurrency dashboard I built to learn data visualisation, real-time market data, interactive charts, and drag-and-drop widgets you can rearrange and save.",
     description:
       "This project came out of curiosity about data visualisation and state management. I wanted to go beyond simple list-based UIs and build something that actually moved — charts that updated, widgets that could be dragged around and saved across sessions. I used the CoinGecko API with React Query for efficient data fetching and caching, Recharts for bar, line, and pie charts, and DnD Kit for the drag-and-drop layout. Widget configurations persist in localStorage, so the dashboard remembers your setup on reload. It was also my first serious project with TypeScript, and the discipline it forced me into — thinking through data shapes before writing components — quietly changed how I approach every project since.",
     tags: ["React", "TypeScript", "Recharts", "React Query", "DnD Kit", "CoinGecko API"],
@@ -115,7 +115,7 @@ export const projectsData = [
   {
     title: "Game Hub",
     about:
-      "A game discovery app I built for fun — browse thousands of games, filter by genre or platform, and find your next obsession.",
+      "A game discovery app I built for fun, browse thousands of games, filter by genre or platform, and find your next obsession.",
     description:
       "Game Hub was a purely fun project, but it taught me a lot. I built it to get comfortable with TypeScript in a low-stakes environment — somewhere I could experiment without the pressure of a school deadline or a client. The app pulls from the RAWG API and lets you browse a large catalogue of games, filter by genre, platform, or rating, and search for something specific. The UI is clean and fast, built with Vite for a snappy development experience. What I took away from this project wasn't just the TypeScript practice — it was learning how to structure an app around external API data: how to handle loading states gracefully, keep the UI responsive, and avoid the kind of data-fetching spaghetti that makes projects hard to maintain.",
     tags: ["TypeScript", "React", "Vite", "RAWG API", "CSS Modules"],
