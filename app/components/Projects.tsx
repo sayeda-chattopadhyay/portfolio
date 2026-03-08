@@ -17,11 +17,11 @@ const Projects = () => {
       </div>
 
       {/* Grid of remaining projects */}
-      <div className="px-4 mt-10">
-        <h2 className="text-sm font-semibold text-center mb-6 text-gray-700 dark:text-white/60 tracking-wide uppercase">
+      <div className="px-4 mt-20">
+        <h2 className="text-sm font-semibold text-center mb-10 text-gray-700 dark:text-white/60 tracking-wide uppercase">
           More Projects
         </h2>
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-4xl mx-auto">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-12 max-w-4xl mx-auto">
           {rest.map((project, index) => (
             <ProjectCard key={index} {...project} />
           ))}
