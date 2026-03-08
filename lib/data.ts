@@ -96,7 +96,14 @@ export const projectsData = [
       "My first React project — a fully functional eCommerce store where I learned to think in components, manage state, and build something a real user could actually shop from.",
     description:
       "la-boutique was the project where React stopped feeling foreign and started feeling like home. It was a Noroff assignment, but I treated it like a real store. I built out product browsing, search, a shopping cart with add and remove functionality, and a checkout flow. Styling was done with Bootstrap and styled-components, and I used Yup with react-hook-form to make the contact form properly validated — not just cosmetically. Looking back, this project was more about learning how to think in React than about any specific feature. Every bug I hit, every re-render I had to debug, every component I had to redesign — it all built the foundation I still rely on.",
-    tags: ["JavaScript", "React", "Bootstrap", "Styled Components", "Yup", "React Hook Form"],
+    tags: [
+      "JavaScript",
+      "React",
+      "Bootstrap",
+      "Styled Components",
+      "Yup",
+      "React Hook Form",
+    ],
     imageUrl: eCommerceWebsite,
     gitHubUrl: "https://github.com/sayeda-chattopadhyay/la-boutique",
     liveUrl: "https://la-boutique.netlify.app",
@@ -107,7 +114,14 @@ export const projectsData = [
       "A customisable cryptocurrency dashboard I built to learn data visualisation, real-time market data, interactive charts, and drag-and-drop widgets you can rearrange and save.",
     description:
       "This project came out of curiosity about data visualisation and state management. I wanted to go beyond simple list-based UIs and build something that actually moved — charts that updated, widgets that could be dragged around and saved across sessions. I used the CoinGecko API with React Query for efficient data fetching and caching, Recharts for bar, line, and pie charts, and DnD Kit for the drag-and-drop layout. Widget configurations persist in localStorage, so the dashboard remembers your setup on reload. It was also my first serious project with TypeScript, and the discipline it forced me into — thinking through data shapes before writing components — quietly changed how I approach every project since.",
-    tags: ["React", "TypeScript", "Recharts", "React Query", "DnD Kit", "CoinGecko API"],
+    tags: [
+      "React",
+      "TypeScript",
+      "Recharts",
+      "React Query",
+      "DnD Kit",
+      "CoinGecko API",
+    ],
     imageUrl: dashboardWebpage,
     gitHubUrl: "https://github.com/sayeda-chattopadhyay/dashboard",
     liveUrl: "https://chart-dashx.netlify.app/",
@@ -284,7 +298,7 @@ export const socialLinks = [
   },
   {
     name: "LinkedIn",
-    url: "https://www.linkedin.com/in/sayeda-chattopadhyay/",
+    url: "https://www.linkedin.com/in/sayedac/",
   },
   {
     name: "Email",
