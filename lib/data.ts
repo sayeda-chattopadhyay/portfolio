@@ -1,5 +1,42 @@
 import eCommerceWebsite from "@/public/eCommerce.jpg";
 import hotelWebsite from "@/public/holidaze.jpg";
+import AiSkillVita from "@/public/AiSillVita.png";
+
+export const normi = [
+  {
+    name: "Normi",
+    company: "Normi",
+    location: "Trondheim, Norway",
+    website:"https://normi.no/",
+    jobTitle: "Full-Stack Developer (Frontend Specialisation)",
+    duration: "May 2024 – Present",
+    description:
+      "Working as a full-stack developer with a frontend focus, building internal tools and dashboards that support organisational workflows at scale.",
+    responsibilities: [
+      "Architected organisational dashboards with real-time metrics, team management, AI usage analytics, and role-based access control (RBAC).",
+      "Built an AI-powered Job Spec Builder — users upload rough notes and the tool generates structured job listings using the OpenAI API and Vercel AI SDK.",
+      "Designed and owned the database schema and Prisma ORM layer, writing optimised queries and managing PostgreSQL migrations.",
+      "Built a scalable reusable component library with ShadCN and Tailwind CSS, improving development velocity and design consistency.",
+      "Implemented authentication and session management using NextAuth.js (OAuth 2.0 / JWT) with role-based access control.",
+      "Refactored legacy codebases for improved performance, maintainability, and type safety using TypeScript best practices.",
+      "Collaborated in an agile team — sprint planning, code reviews, and technical decision-making with designers, backend engineers, and product managers.",
+    ],
+    technologies: [
+      "Next.js 15",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Styled Components",
+      "PostgreSQL",
+      "Prisma ORM",
+      "OpenAI API",
+      "Vercel AI SDK",
+      "NextAuth.js",
+      "Vercel",
+      "Bitbucket",
+    ],
+  },
+] as const;
 
 export const links = [
   {
@@ -11,10 +48,6 @@ export const links = [
     path: "/about",
   },
 
-  // {
-  //   name: "Skills",
-  //   hash: "#skills",
-  // },
   {
     name: "Projects",
     path: "/projects",
@@ -26,6 +59,44 @@ export const links = [
 ] as const;
 
 export const projectsData = [
+  {
+    title: "AISkillVita",
+    about:
+      "An AI-powered tool that helps job seekers create tailored CVs and cover letters by analysing job postings and matching them against their existing skills.",
+    description:
+      "AISkillVita is a personal project I built to explore real-world AI integration. Users upload their PDF CV once and the app parses and structures their professional information, then analyses any job posting to produce a fit score, highlight skill matches, and flag gaps. From there, it generates a customised CV and cover letter for that specific role, with in-browser editing and one-click PDF download. Building this gave me hands-on experience with PDF processing, streaming AI responses, and designing a smooth end-to-end user flow around generative AI.",
+    tags: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Vercel AI SDK",
+      "Google Gemini API",
+      "PDF Processing",
+    ],
+    imageUrl: AiSkillVita,
+    gitHubUrl: "https://github.com/sayeda-chattopadhyay/aiskillvita",
+    liveUrl: "https://aiskillvita.vercel.app/",
+  },
+  {
+    title: "Project Four",
+    about: "Placeholder — replace with your project description once ready.",
+    description:
+      "Full description coming soon. This project will showcase another piece of your work.",
+    tags: ["React", "TypeScript", "Tailwind CSS"],
+    imageUrl: eCommerceWebsite,
+    gitHubUrl: "https://github.com/sayeda-chattopadhyay",
+    liveUrl: "#",
+  },
+  {
+    title: "Project Five",
+    about: "Placeholder — replace with your project description once ready.",
+    description:
+      "Full description coming soon. This project will showcase another piece of your work.",
+    tags: ["Next.js", "TypeScript", "Tailwind CSS"],
+    imageUrl: hotelWebsite,
+    gitHubUrl: "https://github.com/sayeda-chattopadhyay",
+    liveUrl: "#",
+  },
   {
     title: "la-boutique",
     about:
