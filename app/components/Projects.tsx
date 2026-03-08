@@ -1,27 +1,31 @@
 import React from "react";
-import Link from "next/link";
 import SectionHeading from "./Section-heading";
 import { projectsData } from "@/lib/data";
 import Project from "@/app/components/Project";
+import ProjectCard from "@/app/components/ProjectCard";
 
 const Projects = () => {
+  const [featured, ...rest] = projectsData;
+
   return (
     <section className="mb-28">
       <SectionHeading>My projects</SectionHeading>
-      <div className="flex flex-col gap-8 items-center px-4 py-2">
-        {projectsData.map((project, index) => (
-          <React.Fragment key={index}>
-            <Project {...project} />
-          </React.Fragment>
-        ))}
+
+      {/* Featured project */}
+      <div className="flex flex-col items-center px-4 py-2">
+        <Project {...featured} />
       </div>
-      <div className="flex justify-center mt-10">
-        <Link
-          href="/projects"
-          className="border-2 border-[#803363]/80 px-6 py-2 text-[#803363] font-semibold rounded-lg hover:bg-[#803363] hover:text-white transition dark:text-white/80 dark:border-white/60 dark:hover:bg-white dark:hover:text-[#803363]"
-        >
-          View More
-        </Link>
+
+      {/* Grid of remaining projects */}
+      <div className="px-4 mt-10">
+        <h2 className="text-sm font-semibold text-center mb-6 text-gray-700 dark:text-white/60 tracking-wide uppercase">
+          More Projects
+        </h2>
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-4xl mx-auto">
+          {rest.map((project, index) => (
+            <ProjectCard key={index} {...project} />
+          ))}
+        </div>
       </div>
     </section>
   );
